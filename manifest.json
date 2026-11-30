@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tracklete AI Nutrition & Macro Logger",
+  "version": "1.0",
+  "description": "Log daily food intake in natural language, calculate calories & macros with AI, and insert directly into Tracklete Bodystats comments.",
+  "host_permissions": [
+    "https://*.tracklete.io/*",
+    "https://generativelanguage.googleapis.com/*"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.tracklete.io/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
